@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Me</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-[#0a0a0f] text-slate-100 min-h-screen overflow-x-hidden">
+
+  <!-- HEADER -->
+  <div class="site-header relative overflow-hidden text-center py-5 px-4 font-extrabold text-sm tracking-[2px] uppercase text-white shadow-[0_8px_32px_rgba(109,40,217,.4)]"
+       style="background:linear-gradient(135deg,#6d28d9,#2563eb,#06b6d4)">
+    <i class="fas fa-user-circle mr-2"></i> About Me
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="sticky top-0 z-50 bg-[rgba(10,10,15,0.85)] backdrop-blur-xl border-b border-white/10 py-3.5">
+    <div class="max-w-5xl mx-auto px-6 flex items-center justify-between lg:justify-center">
+      <button id="navToggle" class="lg:hidden text-slate-300 text-xl">
+        <i class="fas fa-bars"></i>
+      </button>
+      <ul id="navMenu"
+          class="hidden lg:flex flex-col lg:flex-row gap-1
+                 absolute lg:static top-full left-0 w-full lg:w-auto
+                 bg-[rgba(10,10,15,0.97)] lg:bg-transparent
+                 px-6 lg:px-0 py-4 lg:py-0 border-b lg:border-0 border-white/10">
+        <li><a href="index.html"
+               class="block px-5 py-2 rounded-full text-sm font-semibold text-slate-300 hover:text-white hover:-translate-y-0.5 transition-all duration-300 hover:[background:linear-gradient(135deg,#6d28d9,#2563eb,#06b6d4)] hover:shadow-[0_8px_20px_rgba(109,40,217,.4)]">
+          <i class="fas fa-home mr-1"></i>Home</a></li>
+        <li><a href="biodata.html"
+               class="block px-5 py-2 rounded-full text-sm font-semibold text-slate-300 hover:text-white hover:-translate-y-0.5 transition-all duration-300 hover:[background:linear-gradient(135deg,#6d28d9,#2563eb,#06b6d4)] hover:shadow-[0_8px_20px_rgba(109,40,217,.4)]">
+          <i class="fas fa-id-card mr-1"></i>Biodata</a></li>
+        <li><a href="about_me.html" class="block px-5 py-2 rounded-full text-sm font-semibold text-white"
+               style="background:linear-gradient(135deg,#6d28d9,#2563eb,#06b6d4);box-shadow:0 8px 20px rgba(109,40,217,.4)">
+          <i class="fas fa-user mr-1"></i>About</a></li>
+        <li><a href="hobi.html"
+               class="block px-5 py-2 rounded-full text-sm font-semibold text-slate-300 hover:text-white hover:-translate-y-0.5 transition-all duration-300 hover:[background:linear-gradient(135deg,#6d28d9,#2563eb,#06b6d4)] hover:shadow-[0_8px_20px_rgba(109,40,217,.4)]">
+          <i class="fas fa-heart mr-1"></i>Hobi</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- CONTENT -->
+  <div class="max-w-5xl mx-auto px-6 py-16">
+    <!-- Profile Card -->
+    <div class="glass-card relative overflow-hidden bg-white/[0.07] border border-white/10 rounded-[28px] backdrop-blur-xl shadow-[0_20px_50px_rgba(0,0,0,.5)] p-10 md:p-14 text-center transition-all duration-300 hover:-translate-y-1.5">
+
+      <i class="fas fa-user-circle text-[5rem] mb-4 block" style="color:#6d28d9;opacity:.8"></i>
+      <h2 class="grad-text text-3xl md:text-4xl font-extrabold mb-1">Halo, Saya Riswanda Putra</h2>
+      <p class="text-slate-400 text-lg mb-8">Mahasiswa GreenFlag</p>
+
+      <!-- Info boxes -->
+      <div class="flex justify-center mb-8">
+        <div class="w-full max-w-2xl space-y-3">
+          <div class="bg-white/[0.07] border border-white/10 rounded-2xl backdrop-blur-xl p-4 text-left">
+            <p class="text-slate-400 text-sm">
+              <i class="fas fa-graduation-cap mr-2 text-cyan-400"></i>
+              Sedang mempelajari HTML Forms, Links, dan CSS.
+            </p>
+          </div>
+          <div class="bg-white/[0.07] border border-white/10 rounded-2xl backdrop-blur-xl p-4 text-left">
+            <p class="text-slate-400 text-sm">
+              <i class="fas fa-laptop-code mr-2 text-cyan-400"></i>
+              Website ini menunjukkan kemampuan saya dalam membuat navigasi antar halaman dan form interaktif.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Skills -->
+      <h5 class="font-bold text-white mb-3">Skills</h5>
+      <div class="mb-8 flex flex-wrap justify-center gap-2">
+        <span class="px-4 py-1.5 rounded-full text-sm font-bold text-white transition-all duration-300 hover:-translate-y-1 cursor-default"
+              style="background:linear-gradient(135deg,#f59e0b,#ef4444)">HTML</span>
+        <span class="px-4 py-1.5 rounded-full text-sm font-bold text-white transition-all duration-300 hover:-translate-y-1 cursor-default"
+              style="background:linear-gradient(135deg,#f59e0b,#ef4444)">CSS</span>
+        <span class="px-4 py-1.5 rounded-full text-sm font-bold text-white transition-all duration-300 hover:-translate-y-1 cursor-default"
+              style="background:linear-gradient(135deg,#f59e0b,#ef4444)">Forms</span>
+        <span class="px-4 py-1.5 rounded-full text-sm font-bold text-white transition-all duration-300 hover:-translate-y-1 cursor-default"
+              style="background:linear-gradient(135deg,#f59e0b,#ef4444)">Links</span>
+        <span class="px-4 py-1.5 rounded-full text-sm font-bold text-white transition-all duration-300 hover:-translate-y-1 cursor-default"
+              style="background:linear-gradient(135deg,#f59e0b,#ef4444)">Responsive</span>
+      </div>
+
+      <a href="index.html"
+         class="inline-flex items-center gap-2 px-8 py-3.5 rounded-full font-bold text-white transition-all duration-300 hover:-translate-y-1.5 hover:scale-[1.03] hover:shadow-[0_20px_45px_rgba(109,40,217,.55)]"
+         style="background:linear-gradient(135deg,#6d28d9,#2563eb,#06b6d4);box-shadow:0 10px 30px rgba(109,40,217,.4)">
+        <i class="fas fa-arrow-left"></i> Kembali ke Home
+      </a>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById('navToggle').addEventListener('click', () => {
+      document.getElementById('navMenu').classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>

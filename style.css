@@ -1,0 +1,66 @@
+/* ========================================
+   STYLE.CSS - Tailwind Custom Supplement
+   Hanya untuk hal yang tidak bisa dilakukan
+   langsung oleh Tailwind utility classes
+======================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap');
+
+/* Font global */
+body { font-family: 'Plus Jakarta Sans', sans-serif; }
+
+/* Background ambient radial */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(circle at 20% 80%, rgba(109,40,217,.12) 0%, transparent 50%),
+    radial-gradient(circle at 80% 20%, rgba(239,68,68,.10) 0%, transparent 50%),
+    radial-gradient(circle at 50% 50%, rgba(6,182,212,.07) 0%, transparent 60%);
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* Gradient text utility */
+.grad-text {
+  background: linear-gradient(135deg, #6d28d9, #2563eb, #06b6d4);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Header shine animation */
+@keyframes shine {
+  to { left: 100%; }
+}
+.site-header::after {
+  content: '';
+  position: absolute;
+  top: 0; left: -100%; width: 100%; height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,.3), transparent);
+  animation: shine 3.5s infinite;
+}
+
+/* Glass card top border gradient */
+.glass-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0; height: 3px;
+  background: linear-gradient(135deg, #6d28d9, #2563eb, #06b6d4);
+}
+
+/* Hobby card top border gradient */
+.hobby-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0; height: 3px;
+  background: linear-gradient(135deg, #6d28d9, #2563eb, #06b6d4);
+}
+
+/* Success box slide-up animation */
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.success-box { animation: slideUp .6s ease; }

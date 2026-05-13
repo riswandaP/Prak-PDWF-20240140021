@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hobi Saya</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-[#0a0a0f] text-slate-100 min-h-screen overflow-x-hidden">
+
+  <!-- HEADER -->
+  <div class="site-header relative overflow-hidden text-center py-5 px-4 font-extrabold text-sm tracking-[2px] uppercase text-white shadow-[0_8px_32px_rgba(109,40,217,.4)]"
+       style="background:linear-gradient(135deg,#6d28d9,#2563eb,#06b6d4)">
+    <i class="fas fa-heart mr-2"></i> Hobi Favorit Saya
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="sticky top-0 z-50 bg-[rgba(10,10,15,0.85)] backdrop-blur-xl border-b border-white/10 py-3.5">
+    <div class="max-w-5xl mx-auto px-6 flex items-center justify-between lg:justify-center">
+      <button id="navToggle" class="lg:hidden text-slate-300 text-xl">
+        <i class="fas fa-bars"></i>
+      </button>
+      <ul id="navMenu"
+          class="hidden lg:flex flex-col lg:flex-row gap-1
+                 absolute lg:static top-full left-0 w-full lg:w-auto
+                 bg-[rgba(10,10,15,0.97)] lg:bg-transparent
+                 px-6 lg:px-0 py-4 lg:py-0 border-b lg:border-0 border-white/10">
+        <li><a href="index.html"
+               class="block px-5 py-2 rounded-full text-sm font-semibold text-slate-300 hover:text-white hover:-translate-y-0.5 transition-all duration-300 hover:[background:linear-gradient(135deg,#6d28d9,#2563eb,#06b6d4)] hover:shadow-[0_8px_20px_rgba(109,40,217,.4)]">
+          <i class="fas fa-home mr-1"></i>Home</a></li>
+        <li><a href="biodata.html"
+               class="block px-5 py-2 rounded-full text-sm font-semibold text-slate-300 hover:text-white hover:-translate-y-0.5 transition-all duration-300 hover:[background:linear-gradient(135deg,#6d28d9,#2563eb,#06b6d4)] hover:shadow-[0_8px_20px_rgba(109,40,217,.4)]">
+          <i class="fas fa-id-card mr-1"></i>Biodata</a></li>
+        <li><a href="about_me.html"
+               class="block px-5 py-2 rounded-full text-sm font-semibold text-slate-300 hover:text-white hover:-translate-y-0.5 transition-all duration-300 hover:[background:linear-gradient(135deg,#6d28d9,#2563eb,#06b6d4)] hover:shadow-[0_8px_20px_rgba(109,40,217,.4)]">
+          <i class="fas fa-user mr-1"></i>About</a></li>
+        <li><a href="hobi.html" class="block px-5 py-2 rounded-full text-sm font-semibold text-white"
+               style="background:linear-gradient(135deg,#6d28d9,#2563eb,#06b6d4);box-shadow:0 8px 20px rgba(109,40,217,.4)">
+          <i class="fas fa-heart mr-1"></i>Hobi</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- CONTENT -->
+  <div class="max-w-5xl mx-auto px-6 py-16">
+
+    <!-- Hobby Cards -->
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
+
+      <div class="hobby-card relative overflow-hidden bg-white/[0.07] border border-white/10 rounded-[20px] backdrop-blur-xl p-8 text-center transition-all duration-[400ms] hover:-translate-y-3 hover:shadow-[0_30px_60px_rgba(0,0,0,.5)]">
+        <div class="text-[3.5rem] mb-4">📚</div>
+        <h5 class="grad-text font-extrabold mb-2">Membaca</h5>
+        <p class="text-slate-400 text-sm">Buku pemrograman dan novel fiksi ilmiah</p>
+      </div>
+
+      <div class="hobby-card relative overflow-hidden bg-white/[0.07] border border-white/10 rounded-[20px] backdrop-blur-xl p-8 text-center transition-all duration-[400ms] hover:-translate-y-3 hover:shadow-[0_30px_60px_rgba(0,0,0,.5)]">
+        <div class="text-[3.5rem] mb-4">⚽</div>
+        <h5 class="grad-text font-extrabold mb-2">Futsal</h5>
+        <p class="text-slate-400 text-sm">Main bareng temen setiap weekend</p>
+      </div>
+
+      <div class="hobby-card relative overflow-hidden bg-white/[0.07] border border-white/10 rounded-[20px] backdrop-blur-xl p-8 text-center transition-all duration-[400ms] hover:-translate-y-3 hover:shadow-[0_30px_60px_rgba(0,0,0,.5)]">
+        <div class="text-[3.5rem] mb-4">🎮</div>
+        <h5 class="grad-text font-extrabold mb-2">Gaming</h5>
+        <p class="text-slate-400 text-sm">Valorant & Mobile Legends</p>
+      </div>
+
+      <div class="hobby-card relative overflow-hidden bg-white/[0.07] border border-white/10 rounded-[20px] backdrop-blur-xl p-8 text-center transition-all duration-[400ms] hover:-translate-y-3 hover:shadow-[0_30px_60px_rgba(0,0,0,.5)]">
+        <div class="text-[3.5rem] mb-4">🎸</div>
+        <h5 class="grad-text font-extrabold mb-2">Main Gitar</h5>
+        <p class="text-slate-400 text-sm">Belajar lagu-lagu pop rock</p>
+      </div>
+
+    </div>
+
+    <!-- Mini Form -->
+    <div class="glass-card relative overflow-hidden bg-white/[0.07] border border-white/10 rounded-3xl backdrop-blur-xl shadow-[0_20px_50px_rgba(0,0,0,.5)] p-6 mb-6 transition-all duration-300 hover:-translate-y-1.5">
+      <h5 class="font-bold text-white mb-4">
+        <i class="fas fa-question-circle mr-2 text-cyan-400"></i>Hobi favoritmu apa?
+      </h5>
+      <div class="flex gap-3">
+        <input type="text"
+               class="flex-1 bg-white/[0.06] border border-white/10 rounded-full px-5 py-3 text-slate-100 placeholder-slate-500 text-sm focus:outline-none focus:border-violet-500/60 focus:shadow-[0_0_0_3px_rgba(109,40,217,.25)] focus:bg-white/10 transition-all duration-300"
+               placeholder="Tulis hobi kamu...">
+        <button type="button"
+                class="flex items-center gap-2 px-6 py-3 rounded-full font-bold text-white text-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_20px_45px_rgba(109,40,217,.55)]"
+                style="background:linear-gradient(135deg,#6d28d9,#2563eb,#06b6d4);box-shadow:0 10px 30px rgba(109,40,217,.4)">
+          Kirim <i class="fas fa-paper-plane"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Back Button -->
+    <div class="mt-6">
+      <a href="index.html"
+         class="inline-flex items-center gap-2 px-8 py-3.5 rounded-full font-bold text-white transition-all duration-300 hover:-translate-y-1.5 hover:scale-[1.03] hover:shadow-[0_20px_45px_rgba(109,40,217,.55)]"
+         style="background:linear-gradient(135deg,#6d28d9,#2563eb,#06b6d4);box-shadow:0 10px 30px rgba(109,40,217,.4)">
+        <i class="fas fa-home"></i> Kembali ke Home
+      </a>
+    </div>
+
+  </div>
+
+  <script>
+    document.getElementById('navToggle').addEventListener('click', () => {
+      document.getElementById('navMenu').classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Saya - Praktikum Forms & Links</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-[#0a0a0f] text-slate-100 min-h-screen overflow-x-hidden">
+
+  <!-- HEADER -->
+  <div class="site-header relative overflow-hidden text-center py-5 px-4 font-extrabold text-sm tracking-[2px] uppercase text-white shadow-[0_8px_32px_rgba(109,40,217,.4)]"
+       style="background:linear-gradient(135deg,#6d28d9,#2563eb,#06b6d4)">
+    <i class="fas fa-laptop-code mr-2"></i> Praktikum Forms dan Links — Modul 7 PDW
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="sticky top-0 z-50 bg-[rgba(10,10,15,0.85)] backdrop-blur-xl border-b border-white/10 py-3.5">
+    <div class="max-w-5xl mx-auto px-6 flex items-center justify-between lg:justify-center">
+      <button id="navToggle" class="lg:hidden text-slate-300 text-xl">
+        <i class="fas fa-bars"></i>
+      </button>
+      <ul id="navMenu"
+          class="hidden lg:flex flex-col lg:flex-row gap-1
+                 absolute lg:static top-full left-0 w-full lg:w-auto
+                 bg-[rgba(10,10,15,0.97)] lg:bg-transparent
+                 px-6 lg:px-0 py-4 lg:py-0 border-b lg:border-0 border-white/10">
+        <li><a href="index.html" class="block px-5 py-2 rounded-full text-sm font-semibold text-white"
+               style="background:linear-gradient(135deg,#6d28d9,#2563eb,#06b6d4);box-shadow:0 8px 20px rgba(109,40,217,.4)">
+          <i class="fas fa-home mr-1"></i>Home</a></li>
+        <li><a href="biodata.html"
+               class="block px-5 py-2 rounded-full text-sm font-semibold text-slate-300 hover:text-white hover:-translate-y-0.5 transition-all duration-300 hover:[background:linear-gradient(135deg,#6d28d9,#2563eb,#06b6d4)] hover:shadow-[0_8px_20px_rgba(109,40,217,.4)]">
+          <i class="fas fa-id-card mr-1"></i>Biodata</a></li>
+        <li><a href="about_me.html"
+               class="block px-5 py-2 rounded-full text-sm font-semibold text-slate-300 hover:text-white hover:-translate-y-0.5 transition-all duration-300 hover:[background:linear-gradient(135deg,#6d28d9,#2563eb,#06b6d4)] hover:shadow-[0_8px_20px_rgba(109,40,217,.4)]">
+          <i class="fas fa-user mr-1"></i>About Me</a></li>
+        <li><a href="hobi.html"
+               class="block px-5 py-2 rounded-full text-sm font-semibold text-slate-300 hover:text-white hover:-translate-y-0.5 transition-all duration-300 hover:[background:linear-gradient(135deg,#6d28d9,#2563eb,#06b6d4)] hover:shadow-[0_8px_20px_rgba(109,40,217,.4)]">
+          <i class="fas fa-heart mr-1"></i>Hobi</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="py-20">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="glass-card relative overflow-hidden bg-white/[0.07] border border-white/10 rounded-3xl backdrop-blur-xl shadow-[0_20px_50px_rgba(0,0,0,.5)] p-8 md:p-14 text-center transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_0_40px_rgba(109,40,217,.35)]">
+        <h2 class="grad-text text-3xl md:text-4xl font-extrabold mb-3">✨ Selamat Datang di Portfolio Saya</h2>
+        <p class="text-slate-400 text-lg mb-10">
+          Berikut adalah contoh pemakaian <strong class="text-cyan-400">HTML Forms</strong> dan <strong class="text-cyan-400">Links</strong>
+        </p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <a href="biodata.html"
+             class="flex items-center justify-center gap-2 px-6 py-3.5 rounded-full font-bold text-white transition-all duration-300 hover:-translate-y-1.5 hover:scale-[1.03] hover:shadow-[0_20px_45px_rgba(109,40,217,.55)]"
+             style="background:linear-gradient(135deg,#6d28d9,#2563eb,#06b6d4);box-shadow:0 10px 30px rgba(109,40,217,.4)">
+            <i class="fas fa-file-alt"></i> Form Biodata
+          </a>
+          <a href="about_me.html"
+             class="flex items-center justify-center gap-2 px-6 py-3.5 rounded-full font-bold text-white transition-all duration-300 hover:-translate-y-1.5 hover:scale-[1.03] hover:shadow-[0_20px_45px_rgba(109,40,217,.55)]"
+             style="background:linear-gradient(135deg,#6d28d9,#2563eb,#06b6d4);box-shadow:0 10px 30px rgba(109,40,217,.4)">
+            <i class="fas fa-user-circle"></i> About Me
+          </a>
+          <a href="hobi.html"
+             class="flex items-center justify-center gap-2 px-6 py-3.5 rounded-full font-bold text-white transition-all duration-300 hover:-translate-y-1.5 hover:scale-[1.03] hover:shadow-[0_20px_45px_rgba(109,40,217,.55)]"
+             style="background:linear-gradient(135deg,#6d28d9,#2563eb,#06b6d4);box-shadow:0 10px 30px rgba(109,40,217,.4)">
+            <i class="fas fa-gamepad"></i> Hobi Saya
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    document.getElementById('navToggle').addEventListener('click', () => {
+      document.getElementById('navMenu').classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>
